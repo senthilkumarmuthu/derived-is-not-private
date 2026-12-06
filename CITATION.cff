@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite them as below."
 title: "Derived Is Not Private: code, aggregate results and analysis plans"
+doi: "10.5281/zenodo.24900638"
 version: "1.0.0"
 date-released: "2026-12-06"
 license: MIT

@@ -6,7 +6,11 @@ Code, aggregate results and analysis plans for:
 
 ## How to cite
 
-If you use the code, the results or the analysis plans, please cite the Zenodo record of this repository (the DOI will be added here and in `CITATION.cff` once the first release is archived). Please also cite the paper; its reference will be added here once it is published. GitHub's "Cite this repository" button gives the citation from `CITATION.cff`.
+If you use the code, the results or the analysis plans, please cite:
+
+> Muthu, S. K. (2026). *Derived Is Not Private: code, aggregate results and analysis plans* [Computer software and data]. Zenodo. https://doi.org/10.5281/zenodo.24900638
+
+This DOI always points to the latest version. The exact version supporting the manuscript is v1.0.0, https://doi.org/10.5281/zenodo.24900639. Please also cite the paper; its reference will be added here once it is published. GitHub's "Cite this repository" button gives the same citation (from `CITATION.cff`).
 
 Code is MIT licensed; aggregate results, the analysis plans and documentation are CC BY 4.0, which requires attribution (see `LICENSE`).
 
