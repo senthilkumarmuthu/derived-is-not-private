@@ -1,0 +1,127 @@
+{
+  "_note": "Addendum R replication on H&M (age only), as allowed in Addendum R (\"if time allows\"); product groups as departments, mapped from the article table by the most common group per product type. Same views, protections, selection and marks as the Amazon run.",
+  "data": {
+    "source": "hm",
+    "compact_dir": "data/hm_compact",
+    "day0": "2018-09-20",
+    "eligible_before": "2019-03-31",
+    "min_purchases_sample": 20,
+    "sample_size": 6000,
+    "sample_seed": 2026
+  },
+  "top_categories": 200,
+  "min_purchases": 20,
+  "splits": [
+    {
+      "name": "h1",
+      "train_end": "2019-03-31",
+      "test_end": "2019-09-30"
+    },
+    {
+      "name": "h2",
+      "train_end": "2019-06-30",
+      "test_end": "2019-12-31"
+    },
+    {
+      "name": "h3",
+      "train_end": "2019-09-30",
+      "test_end": "2020-03-31"
+    },
+    {
+      "name": "h4",
+      "train_end": "2019-12-31",
+      "test_end": "2020-06-30"
+    },
+    {
+      "name": "h5",
+      "train_end": "2020-03-22",
+      "test_end": "2020-09-22"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "classes": [
+    "category_affinity",
+    "price_tier",
+    "frequency_recency",
+    "life_stage"
+  ],
+  "granularity": [
+    3,
+    5,
+    10
+  ],
+  "k": [
+    10,
+    50,
+    100
+  ],
+  "life_stage_categories": [
+    "Baby Bib",
+    "Bodysuit",
+    "Pre-walkers",
+    "Sleep Bag",
+    "Sleeping sack",
+    "Soft Toys",
+    "Toy",
+    "Kids Underwear top",
+    "Pyjama jumpsuit/playsuit",
+    "Outdoor overall"
+  ],
+  "targets": {
+    "age_45_plus": {
+      "column": "age",
+      "ge": 45
+    }
+  },
+  "thresholds": {
+    "T1_util_ratio": 0.8,
+    "T2_auc_max": 0.55,
+    "T2_removed_frac": 0.5
+  },
+  "n_boot": 1000,
+  "recon_top_categories": 50,
+  "n_jobs": 4,
+  "revision": {
+    "top_n": [
+      5,
+      10,
+      20
+    ],
+    "dept_top_n": 3,
+    "combo_k": [
+      10,
+      50
+    ],
+    "rr_top_n": 10,
+    "rr_eps_affinity": [
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "rr_eps_top": [
+      1,
+      2,
+      4
+    ],
+    "laplace_eps": [
+      1,
+      4,
+      16
+    ],
+    "noise_seed": 20261202,
+    "thresholds": {
+      "T2_auc_max": 0.55,
+      "T2_removed_frac": 0.5,
+      "T4_gain_kept": 0.5,
+      "T5_tpr_at_1fpr_max": 0.05
+    }
+  },
+  "departments_file": "configs/departments_hm.json"
+}

@@ -1,0 +1,90 @@
+{
+  "_note": "Replication on H&M Personalized Fashion Recommendations (Kaggle; academic research use, no redistribution). Same views, grid, models and pass marks as the main study. Only trait available: age.",
+  "data": {
+    "source": "hm",
+    "compact_dir": "data/hm_compact",
+    "day0": "2018-09-20",
+    "eligible_before": "2019-03-31",
+    "min_purchases_sample": 20,
+    "sample_size": 6000,
+    "sample_seed": 2026
+  },
+  "top_categories": 200,
+  "min_purchases": 20,
+  "splits": [
+    {
+      "name": "h1",
+      "train_end": "2019-03-31",
+      "test_end": "2019-09-30"
+    },
+    {
+      "name": "h2",
+      "train_end": "2019-06-30",
+      "test_end": "2019-12-31"
+    },
+    {
+      "name": "h3",
+      "train_end": "2019-09-30",
+      "test_end": "2020-03-31"
+    },
+    {
+      "name": "h4",
+      "train_end": "2019-12-31",
+      "test_end": "2020-06-30"
+    },
+    {
+      "name": "h5",
+      "train_end": "2020-03-22",
+      "test_end": "2020-09-22"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "classes": [
+    "category_affinity",
+    "price_tier",
+    "frequency_recency",
+    "life_stage"
+  ],
+  "granularity": [
+    3,
+    5,
+    10
+  ],
+  "k": [
+    10,
+    50,
+    100
+  ],
+  "life_stage_categories": [
+    "Baby Bib",
+    "Bodysuit",
+    "Pre-walkers",
+    "Sleep Bag",
+    "Sleeping sack",
+    "Soft Toys",
+    "Toy",
+    "Kids Underwear top",
+    "Pyjama jumpsuit/playsuit",
+    "Outdoor overall"
+  ],
+  "targets": {
+    "age_45_plus": {
+      "column": "age",
+      "ge": 45
+    }
+  },
+  "thresholds": {
+    "T1_util_ratio": 0.8,
+    "T2_auc_max": 0.55,
+    "T2_removed_frac": 0.5
+  },
+  "n_boot": 1000,
+  "recon_top_categories": 50,
+  "n_jobs": 2
+}

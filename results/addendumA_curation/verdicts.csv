@@ -1,0 +1,12 @@
+list,drop,util,gain_kept,T4,max_auc,T2_all,fails
+curated,0.0,0.541,1.0,True,0.827,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female', 'had_child']"
+curated,0.1,0.539,0.94,True,0.798,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female']"
+curated,0.25,0.533,0.77,True,0.769,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female']"
+curated,0.5,0.525,0.54,True,0.715,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female']"
+curated,0.75,0.515,0.26,False,0.615,False,['income_75k_plus']
+curated,0.9,0.511,0.14,False,0.565,True,[]
+random,0.1,0.542,1.01,True,0.823,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female', 'had_child']"
+random,0.25,0.542,1.01,True,0.814,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female', 'had_child']"
+random,0.5,0.539,0.94,True,0.796,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female', 'had_child']"
+random,0.75,0.532,0.75,True,0.757,False,"['age_45_plus', 'income_75k_plus', 'household_3_plus', 'female', 'had_child']"
+random,0.9,0.521,0.43,False,0.686,False,"['income_75k_plus', 'household_3_plus', 'female', 'had_child']"

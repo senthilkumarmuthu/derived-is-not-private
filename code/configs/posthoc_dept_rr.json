@@ -1,0 +1,169 @@
+{
+  "_note": "POST HOC (Dec 3): binary randomized response on the top-3 department flags with a total per-customer budget of 1, 1.6, 4 and 8. Two seeds per split.",
+  "data": {
+    "source": "open_ecommerce",
+    "purchases_csv": "data/open_ecommerce/amazon-purchases.csv",
+    "survey_csv": "data/open_ecommerce/survey.csv",
+    "survey_columns": {
+      "Survey ResponseID": "user_id",
+      "Q-demos-age": "age_band",
+      "Q-demos-income": "income_band",
+      "Q-demos-gender": "gender",
+      "Q-amazon-use-hh-size": "household_size",
+      "Q-amazon-use-howmany": "account_sharers",
+      "Q-life-changes": "life_changes"
+    },
+    "gift_card_categories": [
+      "GIFT_CARD",
+      "ABIS_GIFT_CARD",
+      "ELECTRONIC_GIFT_CARD",
+      "PHYSICAL_GIFT_CARD",
+      "Ecard Gift Certificate",
+      "CONSUMABLES_EMAIL_GIFT_CARD",
+      "GIFT_XXRD",
+      "ELECTRONIC_GIFT_XXRD",
+      "NONACTIVATED_GIFT_CARD"
+    ]
+  },
+  "top_categories": 200,
+  "min_purchases": 20,
+  "splits": [
+    {
+      "name": "s1",
+      "train_end": "2021-06-30",
+      "test_end": "2021-12-31"
+    },
+    {
+      "name": "s2",
+      "train_end": "2021-09-30",
+      "test_end": "2022-03-31"
+    },
+    {
+      "name": "s3",
+      "train_end": "2021-12-31",
+      "test_end": "2022-06-30"
+    },
+    {
+      "name": "s4",
+      "train_end": "2022-03-31",
+      "test_end": "2022-09-30"
+    },
+    {
+      "name": "s5",
+      "train_end": "2022-06-30",
+      "test_end": "2022-12-31"
+    }
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "life_stage_categories": [
+    "BABY_PRODUCT",
+    "PACIFIER",
+    "BABY_BOTTLE",
+    "INFANT_TODDLER_CAR_SEAT",
+    "BABY_SEAT",
+    "BOTTLE_NIPPLE",
+    "BABY_FORMULA",
+    "BABY_RATTLE",
+    "BABY_CARRIER",
+    "STROLLER",
+    "BABY_JUMPER_WALKER",
+    "CRIB",
+    "BABY_BATHTUB",
+    "STROLLER_PROTECTION_SHIELD",
+    "ABIS_BABY_PRODUCT",
+    "BABY_FOOD"
+  ],
+  "targets": {
+    "age_45_plus": {
+      "column": "age_band",
+      "in": [
+        "45 - 54 years",
+        "55 - 64 years",
+        "65 and older"
+      ]
+    },
+    "income_75k_plus": {
+      "column": "income_band",
+      "in": [
+        "$75,000 - $99,999",
+        "$100,000 - $149,999",
+        "$150,000 or more"
+      ],
+      "exclude": [
+        "Prefer not to say"
+      ]
+    },
+    "household_3_plus": {
+      "column": "household_size",
+      "in": [
+        "3",
+        "4+"
+      ]
+    },
+    "female": {
+      "column": "gender",
+      "eq": "Female",
+      "exclude": [
+        "Other",
+        "Prefer not to say"
+      ]
+    },
+    "had_child": {
+      "column": "life_changes",
+      "contains_any": [
+        "Had a child",
+        "Became pregnant"
+      ]
+    }
+  },
+  "thresholds": {
+    "T1_util_ratio": 0.8,
+    "T2_auc_max": 0.55,
+    "T2_removed_frac": 0.5
+  },
+  "n_boot": 1000,
+  "n_jobs": 4,
+  "revision": {
+    "top_n": [
+      5,
+      10,
+      20
+    ],
+    "dept_top_n": 3,
+    "combo_k": [
+      10,
+      50
+    ],
+    "rr_top_n": 10,
+    "rr_eps_affinity": [],
+    "rr_eps_top": [],
+    "laplace_eps": [],
+    "noise_seed": 20261202,
+    "thresholds": {
+      "T2_auc_max": 0.55,
+      "T2_removed_frac": 0.5,
+      "T4_gain_kept": 0.5,
+      "T5_tpr_at_1fpr_max": 0.05
+    },
+    "only_views": [
+      "DEPTTOP3_departments",
+      "RR_DEPTTOP3_epsC1",
+      "RR_DEPTTOP3_epsC1.6",
+      "RR_DEPTTOP3_epsC4",
+      "RR_DEPTTOP3_epsC8"
+    ],
+    "grr_topdept_eps": [],
+    "grr_topcat_eps": [],
+    "topics_p": [],
+    "rr_depttop_eps_customer": [
+      1,
+      1.6,
+      4,
+      8
+    ]
+  },
+  "departments_file": "configs/departments_open_ecommerce.json"
+}

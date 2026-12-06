@@ -1,0 +1,12 @@
+view,gain_lo,gain_hi,T4,T2_age_45_plus,T5_age_45_plus,T2_female,T5_female,T2_had_child,T5_had_child,T2_household_3_plus,T5_household_3_plus,T2_income_75k_plus,T5_income_75k_plus,passes_all,p_pass_all
+AFF3_full_affinity,1.0,1.0,pass,fail,fail,fail,fail,fail,fail,fail,indeterminate,fail,indeterminate,fail,0.0
+GRR_TOPCAT_eps2,0.0,0.0,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+GRR_TOPCAT_eps4,0.0,0.0,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+GRR_TOPCAT_eps8,0.1784234606331938,0.2418559521150717,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+GRR_TOPDEPT_eps1,0.0,0.0,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+GRR_TOPDEPT_eps2,-0.0027514981954251264,0.004062991250573476,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+GRR_TOPDEPT_eps4,0.21740542518590325,0.25925268188089795,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+GRR_TOPDEPT_eps8,0.3418496666723738,0.40007748590892483,fail,pass,pass,pass,pass,indeterminate,pass,pass,pass,pass,pass,fail,0.0
+TOPICS5_p0.05,0.8089273229138549,0.8668323587612495,pass,fail,pass,fail,fail,indeterminate,indeterminate,fail,pass,pass,pass,fail,0.0
+V0_popularity,0.0,0.0,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+V1_raw_history,0.3215413169906166,0.3779760398753078,fail,fail,fail,fail,fail,fail,fail,fail,fail,fail,indeterminate,fail,0.0

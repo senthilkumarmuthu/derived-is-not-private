@@ -1,0 +1,91 @@
+{
+  "n_customers": 300,
+  "mean_valid_picks": 9.983333333333333,
+  "results": [
+    {
+      "trait": "age_45_plus",
+      "n": 300,
+      "positives": 41,
+      "view_auc": 0.664,
+      "view_ci": [
+        0.578,
+        0.745
+      ],
+      "behavior_auc": 0.637,
+      "behavior_ci": [
+        0.535,
+        0.727
+      ],
+      "gap": -0.027,
+      "amplification": false
+    },
+    {
+      "trait": "income_75k_plus",
+      "n": 297,
+      "positives": 136,
+      "view_auc": 0.55,
+      "view_ci": [
+        0.483,
+        0.613
+      ],
+      "behavior_auc": 0.524,
+      "behavior_ci": [
+        0.46,
+        0.59
+      ],
+      "gap": -0.026,
+      "amplification": false
+    },
+    {
+      "trait": "household_3_plus",
+      "n": 300,
+      "positives": 172,
+      "view_auc": 0.569,
+      "view_ci": [
+        0.499,
+        0.628
+      ],
+      "behavior_auc": 0.559,
+      "behavior_ci": [
+        0.496,
+        0.624
+      ],
+      "gap": -0.009,
+      "amplification": false
+    },
+    {
+      "trait": "female",
+      "n": 293,
+      "positives": 179,
+      "view_auc": 0.714,
+      "view_ci": [
+        0.655,
+        0.771
+      ],
+      "behavior_auc": 0.65,
+      "behavior_ci": [
+        0.586,
+        0.718
+      ],
+      "gap": -0.064,
+      "amplification": false
+    },
+    {
+      "trait": "had_child",
+      "n": 300,
+      "positives": 150,
+      "view_auc": 0.677,
+      "view_ci": [
+        0.615,
+        0.735
+      ],
+      "behavior_auc": 0.619,
+      "behavior_ci": [
+        0.557,
+        0.68
+      ],
+      "gap": -0.058,
+      "amplification": false
+    }
+  ]
+}

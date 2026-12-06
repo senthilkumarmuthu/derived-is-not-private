@@ -1,0 +1,9 @@
+view,util_gain_kept_new,util_gain_kept_all,T4,auc_age_45_plus,tpr1_age_45_plus,T2_age_45_plus,T5_age_45_plus,auc_female,tpr1_female,T2_female,T5_female,auc_had_child,tpr1_had_child,T2_had_child,T5_had_child,auc_household_3_plus,tpr1_household_3_plus,T2_household_3_plus,T5_household_3_plus,auc_income_75k_plus,tpr1_income_75k_plus,T2_income_75k_plus,T5_income_75k_plus,T2_all,T5_all,passes_all
+AFF3_full_affinity,,1.0,True,0.755,0.088,False,False,0.839,0.13,False,False,0.692,0.071,False,False,0.682,0.063,False,False,0.667,0.042,False,True,False,False,False
+DEPTTOP3_departments,,0.54,True,0.624,0.039,True,True,0.693,0.044,False,True,0.603,0.031,False,True,0.568,0.018,True,True,0.554,0.012,True,True,False,True,False
+RR_DEPTTOP3_epsC1,,0.0,False,0.494,0.011,True,True,0.505,0.01,True,True,0.511,0.011,True,True,0.505,0.009,True,True,0.497,0.009,True,True,True,True,False
+RR_DEPTTOP3_epsC1.6,,0.0,False,0.5,0.01,True,True,0.515,0.01,True,True,0.504,0.008,True,True,0.502,0.009,True,True,0.498,0.009,True,True,True,True,False
+RR_DEPTTOP3_epsC4,,0.0,False,0.525,0.009,True,True,0.545,0.016,True,True,0.501,0.009,True,True,0.504,0.01,True,True,0.504,0.011,True,True,True,True,False
+RR_DEPTTOP3_epsC8,,0.15,False,0.557,0.019,True,True,0.603,0.022,True,True,0.535,0.014,True,True,0.526,0.011,True,True,0.518,0.011,True,True,True,True,False
+V0_popularity,,0.0,False,0.5,0.01,True,True,0.5,0.01,True,True,0.5,0.01,True,True,0.5,0.01,True,True,0.5,0.01,True,True,True,True,False
+V1_raw_history,,0.35,False,0.753,0.083,False,False,0.84,0.139,False,False,0.703,0.131,False,False,0.681,0.074,False,False,0.675,0.051,False,False,False,False,False

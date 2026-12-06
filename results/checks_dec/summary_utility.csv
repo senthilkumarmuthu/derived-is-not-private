@@ -1,0 +1,5 @@
+model,metric,mean,std
+own_top,ndcg_all,0.5941,0.0042
+own_top,ndcg_new,0.1647,0.0076
+popularity,ndcg_all,0.506,0.004
+popularity,ndcg_new,0.1647,0.0076

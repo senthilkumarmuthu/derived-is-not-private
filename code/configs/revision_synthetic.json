@@ -1,0 +1,116 @@
+{
+  "_note": "Synthetic smoke test of the revision pipeline. Not a result.",
+  "data": {
+    "source": "synthetic",
+    "params": {
+      "n_users": 1200,
+      "n_categories": 40,
+      "seed": 0
+    }
+  },
+  "min_purchases": 20,
+  "splits": [
+    {
+      "name": "s1",
+      "train_end": "2021-12-31",
+      "test_end": "2022-06-30"
+    }
+  ],
+  "seeds": [
+    0
+  ],
+  "classes": [
+    "category_affinity",
+    "price_tier",
+    "frequency_recency",
+    "life_stage"
+  ],
+  "granularity": [
+    3,
+    10
+  ],
+  "k": [
+    10,
+    100
+  ],
+  "life_stage_categories": [
+    "cat_00",
+    "cat_01",
+    "cat_02"
+  ],
+  "targets": {
+    "age_45_plus": {
+      "column": "age_band",
+      "in": [
+        "45-54",
+        "55-64",
+        "65+"
+      ]
+    },
+    "income_75k_plus": {
+      "column": "income_band",
+      "in": [
+        "75-100k",
+        "100-150k",
+        "150k+"
+      ]
+    },
+    "household_3_plus": {
+      "column": "household_size",
+      "ge": 3
+    },
+    "female": {
+      "column": "gender",
+      "eq": "female"
+    },
+    "had_child": {
+      "column": "had_child",
+      "eq": 1
+    }
+  },
+  "thresholds": {
+    "T1_util_ratio": 0.8,
+    "T2_auc_max": 0.55,
+    "T2_removed_frac": 0.5
+  },
+  "n_boot": 1000,
+  "n_jobs": 2,
+  "recon_top_categories": 50,
+  "revision": {
+    "top_n": [
+      5,
+      10,
+      20
+    ],
+    "dept_top_n": 3,
+    "combo_k": [
+      10,
+      50
+    ],
+    "rr_top_n": 10,
+    "rr_eps_affinity": [
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "rr_eps_top": [
+      1,
+      2,
+      4
+    ],
+    "laplace_eps": [
+      1,
+      4,
+      16
+    ],
+    "noise_seed": 20261202,
+    "thresholds": {
+      "T2_auc_max": 0.55,
+      "T2_removed_frac": 0.5,
+      "T4_gain_kept": 0.5,
+      "T5_tpr_at_1fpr_max": 0.05
+    }
+  },
+  "departments_file": "configs/departments_synthetic.json"
+}

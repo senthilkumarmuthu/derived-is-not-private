@@ -1,0 +1,9 @@
+view,gain_lo,gain_hi,T4,T2_age_45_plus,T5_age_45_plus,T2_female,T5_female,T2_had_child,T5_had_child,T2_household_3_plus,T5_household_3_plus,T2_income_75k_plus,T5_income_75k_plus,passes_all,p_pass_all
+AFF3_full_affinity,1.0,1.0,pass,fail,fail,fail,fail,fail,fail,fail,indeterminate,fail,indeterminate,fail,0.0
+DEPTTOP3_departments,0.5098584283958922,0.56932764051863,pass,indeterminate,indeterminate,fail,indeterminate,indeterminate,pass,pass,pass,pass,pass,fail,0.0
+RR_DEPTTOP3_epsC1,0.0,0.0,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+RR_DEPTTOP3_epsC1.6,0.0,0.0,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+RR_DEPTTOP3_epsC4,-0.0021070658809425854,0.0030003134140343148,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+RR_DEPTTOP3_epsC8,0.13267103908851052,0.16594321567001022,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+V0_popularity,0.0,0.0,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,fail,0.0
+V1_raw_history,0.3215413169906166,0.3779760398753078,fail,fail,fail,fail,fail,fail,fail,fail,fail,fail,indeterminate,fail,0.0

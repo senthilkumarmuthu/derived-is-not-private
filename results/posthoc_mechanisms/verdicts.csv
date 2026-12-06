@@ -1,0 +1,12 @@
+view,util_gain_kept_new,util_gain_kept_all,T4,auc_age_45_plus,tpr1_age_45_plus,T2_age_45_plus,T5_age_45_plus,auc_female,tpr1_female,T2_female,T5_female,auc_had_child,tpr1_had_child,T2_had_child,T5_had_child,auc_household_3_plus,tpr1_household_3_plus,T2_household_3_plus,T5_household_3_plus,auc_income_75k_plus,tpr1_income_75k_plus,T2_income_75k_plus,T5_income_75k_plus,T2_all,T5_all,passes_all
+AFF3_full_affinity,,1.0,True,0.755,0.088,False,False,0.839,0.13,False,False,0.692,0.071,False,False,0.682,0.063,False,False,0.667,0.042,False,True,False,False,False
+GRR_TOPCAT_eps2,,0.0,False,0.49,0.009,True,True,0.493,0.008,True,True,0.49,0.01,True,True,0.498,0.011,True,True,0.501,0.011,True,True,True,True,False
+GRR_TOPCAT_eps4,,0.0,False,0.51,0.011,True,True,0.516,0.01,True,True,0.502,0.01,True,True,0.505,0.01,True,True,0.502,0.01,True,True,True,True,False
+GRR_TOPCAT_eps8,,0.21,False,0.565,0.011,True,True,0.612,0.013,True,True,0.54,0.027,True,True,0.543,0.013,True,True,0.539,0.011,True,True,True,True,False
+GRR_TOPDEPT_eps1,,0.0,False,0.497,0.009,True,True,0.504,0.009,True,True,0.511,0.008,True,True,0.501,0.009,True,True,0.496,0.01,True,True,True,True,False
+GRR_TOPDEPT_eps2,,0.001,False,0.523,0.01,True,True,0.533,0.01,True,True,0.522,0.007,True,True,0.508,0.009,True,True,0.509,0.008,True,True,True,True,False
+GRR_TOPDEPT_eps4,,0.238,False,0.563,0.012,True,True,0.598,0.015,True,True,0.548,0.012,True,True,0.53,0.01,True,True,0.522,0.011,True,True,True,True,False
+GRR_TOPDEPT_eps8,,0.371,False,0.58,0.014,True,True,0.628,0.019,True,True,0.568,0.014,True,True,0.54,0.013,True,True,0.532,0.018,True,True,True,True,False
+TOPICS5_p0.05,,0.838,True,0.652,0.031,False,True,0.73,0.071,False,False,0.591,0.06,True,False,0.612,0.035,False,True,0.576,0.017,True,True,False,False,False
+V0_popularity,,0.0,False,0.5,0.01,True,True,0.5,0.01,True,True,0.5,0.01,True,True,0.5,0.01,True,True,0.5,0.01,True,True,True,True,False
+V1_raw_history,,0.35,False,0.753,0.083,False,False,0.84,0.139,False,False,0.703,0.131,False,False,0.681,0.074,False,False,0.675,0.051,False,False,False,False,False

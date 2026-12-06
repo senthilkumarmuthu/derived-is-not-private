@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Derived Is Not Private: code, aggregate results and analysis plans"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/senthilkumarmuthu/derived-is-not-private"
+authors:
+  - family-names: Muthu
+    given-names: Senthil Kumar
+    orcid: "https://orcid.org/0009-0005-1202-8312"
+    affiliation: "Independent Researcher"
+keywords:
+  - agentic commerce
+  - AI shopping agents
+  - attribute inference
+  - data minimization
+  - personalization
+  - privacy
